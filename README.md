@@ -56,6 +56,7 @@ Curated list of commercial SaaS task managers, board systems, and daily planning
 | **[OmniFocus](https://www.omnigroup.com/omnifocus/)** | $9.99/mo (Subscription) or $74.99 one-time standard license | 14-day free trial across all platforms; no permanent free tier | ~$8 Million - $12 Million Est. Valuation (The Omni Group, bootstrapped) | Gold standard for strict Getting Things Done (GTD) practitioners; custom perspectives, deferred reviews, and nested hierarchies. |
 | **[TickTick](https://ticktick.com/)** | $3.00/mo ($35.99 billed annually) | Free forever: up to 9 lists, 99 tasks per list, 19 checklists per task, basic Pomodoro timer | ~$5 Million - $10 Million Est. Valuation | Multi-purpose productivity app combining tasks, calendar blocking, customizable Pomodoro timer, and habit trackers in one interface. |
 | **[Habitica](https://habitica.com/)** | $4.99/mo (Subscription for perks/gems) | Free forever: full gameplay, unlimited habits, dailies, to-dos, parties, and pet collections | ~$2 Million - $5 Million Est. Valuation | Gamified habit tracker and task manager transforming personal productivity into a retro 8-bit role-playing game with XP and gear. |
+| [ReMynd](https://remyndai.com) | Freemium | Freemium | - | Local photographic memory for your Mac and your AI agents. |
 
 ---
 
